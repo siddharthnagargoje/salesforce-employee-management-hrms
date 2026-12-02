@@ -1,0 +1,10 @@
+<apex:page standardController="Contact" recordSetVar="contacts" extensions="ContactPortalLoginController" action="{!openPortal}" lightningStylesheets="true" showHeader="false" sidebar="false">
+    <div style="font-family: 'Salesforce Sans', Arial, sans-serif; padding: 2rem; text-align: center;">
+        <p style="font-size: 1rem; color: #181818; margin-bottom: 1rem;">
+            Opening Portal Login page...
+        </p>
+        <apex:outputLink value="/lightning/n/Portal_Login" styleClass="slds-button slds-button_brand">
+            Continue to Portal Login
+        </apex:outputLink>
+    </div>
+</apex:page>

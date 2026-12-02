@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebLink xmlns="http://soap.sforce.com/soap/04/metadata">
+    <fullName>Login_to_portal</fullName>
+    <availability>online</availability>
+    <displayType>massActionButton</displayType>
+    <hasMenubar>true</hasMenubar>
+    <hasScrollbars>true</hasScrollbars>
+    <hasToolbar>true</hasToolbar>
+    <isResizable>true</isResizable>
+    <linkType>page</linkType>
+    <masterLabel>Login to portal</masterLabel>
+    <openType>newWindow</openType>
+    <page>ContactPortalLogin</page>
+    <position>none</position>
+    <protected>false</protected>
+    <requireRowSelection>false</requireRowSelection>
+    <showsLocation>true</showsLocation>
+    <showsStatus>true</showsStatus>
+</WebLink>

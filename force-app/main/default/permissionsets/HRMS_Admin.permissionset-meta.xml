@@ -33,6 +33,10 @@
         <apexClass>SendPayslipEmailInvocable</apexClass>
         <enabled>true</enabled>
     </classAccesses>
+    <classAccesses>
+        <apexClass>ContactPortalLoginController</apexClass>
+        <enabled>true</enabled>
+    </classAccesses>
     <fieldPermissions>
         <editable>true</editable>
         <field>HRMS_Setting__c.Allow_Admin_Delete__c</field>
@@ -144,6 +148,14 @@
         <object>HRMS_Setting__c</object>
         <viewAllRecords>true</viewAllRecords>
     </objectPermissions>
+    <pageAccesses>
+        <apexPage>ContactPortalLogin</apexPage>
+        <enabled>true</enabled>
+    </pageAccesses>
+    <tabSettings>
+        <tab>Portal_Login</tab>
+        <visibility>Visible</visibility>
+    </tabSettings>
     <tabSettings>
         <tab>HRMS_Dashboard</tab>
         <visibility>Visible</visibility>

@@ -1,0 +1,32 @@
+.portal-page-shell {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+.spinner-container {
+    position: relative;
+    min-height: 5rem;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1rem;
+}
+
+.contact-card {
+    border-radius: 0.5rem;
+}
+
+.details-list dt {
+    width: 30%;
+}
+
+.details-list dd {
+    width: 70%;
+}
+
+.empty-state {
+    border-radius: 0.5rem;
+}

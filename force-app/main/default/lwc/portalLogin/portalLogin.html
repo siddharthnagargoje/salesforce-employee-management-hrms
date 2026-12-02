@@ -1,0 +1,84 @@
+<template>
+    <div class="portal-page-shell">
+        <lightning-card title="Portal Login" icon-name="standard:contact">
+            <div slot="actions">
+                <lightning-button
+                    label="Back to Contacts"
+                    icon-name="utility:back"
+                    onclick={handleBackToContacts}
+                ></lightning-button>
+            </div>
+
+            <div class="slds-p-around_medium">
+                <template lwc:if={isLoading}>
+                    <div class="spinner-container">
+                        <lightning-spinner
+                            alternative-text="Loading contact details"
+                            size="medium"
+                        ></lightning-spinner>
+                    </div>
+                </template>
+
+                <template lwc:if={hasError}>
+                    <div
+                        class="slds-notify slds-notify_alert slds-alert_error slds-m-bottom_medium"
+                        role="alert"
+                    >
+                        <span>{errorMessage}</span>
+                    </div>
+                </template>
+
+                <template lwc:if={hasContacts}>
+                    <div class="slds-m-bottom_medium">
+                        <h2 class="slds-text-heading_small slds-m-bottom_small">
+                            Selected Contact(s) for Portal Login
+                        </h2>
+                        <div class="contact-grid">
+                            <template for:each={contacts} for:item="contact">
+                                <article
+                                    key={contact.id}
+                                    class="slds-box slds-theme_default contact-card"
+                                >
+                                    <div class="slds-text-heading_small slds-m-bottom_x-small">
+                                        {contact.name}
+                                    </div>
+                                    <dl class="slds-list_horizontal slds-wrap details-list">
+                                        <dt class="slds-item_label slds-text-color_weak">
+                                            Email:
+                                        </dt>
+                                        <dd class="slds-item_detail">{contact.email}</dd>
+                                        <dt class="slds-item_label slds-text-color_weak">
+                                            Phone:
+                                        </dt>
+                                        <dd class="slds-item_detail">{contact.phone}</dd>
+                                        <dt class="slds-item_label slds-text-color_weak">
+                                            Title:
+                                        </dt>
+                                        <dd class="slds-item_detail">{contact.title}</dd>
+                                        <dt class="slds-item_label slds-text-color_weak">
+                                            Account:
+                                        </dt>
+                                        <dd class="slds-item_detail">{contact.accountName}</dd>
+                                    </dl>
+                                </article>
+                            </template>
+                        </div>
+                    </div>
+                </template>
+
+                <template lwc:if={showEmptySelectionNote}>
+                    <div class="slds-box slds-theme_shade empty-state">
+                        <h2 class="slds-text-heading_small slds-m-bottom_x-small">
+                            Welcome to Portal Login
+                        </h2>
+                        <p class="slds-text-body_regular slds-text-color_weak">
+                            This page was opened from the Contact "Login to portal" list view button.
+                            Select one or more contacts from the list view to prefill contact context,
+                            or customize this page for your portal workflow.
+                        </p>
+                    </div>
+                </template>
+            </div>
+        </lightning-card>
+    </div>
+</template>
